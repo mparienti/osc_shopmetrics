@@ -1,0 +1,19 @@
+{
+    "name": "oxid-solution-catalysts/shopmetrics",
+    "description": "Export  Oxid Shop Metrics as prometheus",
+    "type": "oxideshop-module",
+    "keywords": [
+        "oxid",
+        "modules",
+        "admin"
+    ],
+    "license": [
+        "GPL-3.0-only"
+    ],
+    "version": "1.0.0",
+    "autoload": {
+        "psr-4": {
+            "OxidSolutionCatalysts\\ShopMetrics\\": "src/"
+        }
+    }
+}
