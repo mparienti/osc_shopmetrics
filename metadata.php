@@ -14,5 +14,18 @@ $aModule = [
     'controllers' => [
         'osc_shopmetrics' => \OxidSolutionCatalysts\ShopMetrics\Controller\ShopMetricsController::class,
     ],
-    'settings' => [],
+    'settings' => [
+        [
+            'group' => 'main',
+            'name' => 'OSCShopMetrics_userlogin',
+            'type' => 'str',
+            'value' => ''
+        ],
+        [
+            'group' => 'main',
+            'name' => 'OSCShopMetrics_userpass',
+            'type' => 'str',
+            'value' => ''
+        ]
+    ],
 ];
